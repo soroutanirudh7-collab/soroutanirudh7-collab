@@ -9,27 +9,31 @@ About Me
 
 Technical Skills
 
-Category| Technologies
-Programming| Python, JavaScript
-Web Development| HTML, CSS
-Tools| VS Code, Git, GitHub
-Interests| Artificial Intelligence, Machine Learning, Web Development
+- Python
+- HTML5
+- CSS
+- JavaScript
+- Web Development
+
+Tools
+
+- Visual Studio Code
+- Git
+- GitHub
 
 Currently Learning
 
 - Python Programming
 - JavaScript and Frontend Development
 - Artificial Intelligence and Machine Learning
-- Data Structures and Problem Solving
+- Programming Fundamentals
 
 Academic Work
 
-- Practising programming through university coursework.
-- Developing foundational web development skills.
-- Exploring practical applications of programming concepts.
+Currently developing programming and web development skills through university coursework and practical assignments.
 
 Connect With Me
 
 - GitHub: https://github.com/soroutanirudh7-collab
-- LinkedIn: [Add LinkedIn URL]
-- Email: [Add Email Address]
+- LinkedIn: https://www.linkedin.com/in/anirudh-sorout-220642437
+- Email: soroutanirudh7@gmail.com
