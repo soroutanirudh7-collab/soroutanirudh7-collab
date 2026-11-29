@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I'm Anirudh Sorout 👋
 
-<!--
-**soroutanirudh7-collab/soroutanirudh7-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+- 🎓 First-year B.Tech CSE (AI & ML) student at K.R. Mangalam University.
+- 💻 Interested in Web Development and Artificial Intelligence.
+- 🌱 Currently learning Python, HTML, CSS and JavaScript.
+- 🚀 Exploring programming, problem-solving and new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+Category| Technologies
+Programming| Python, JavaScript
+Web Development| HTML, CSS
+Tools| VS Code, Git, GitHub
+Interests| Artificial Intelligence, Machine Learning, Web Development
+
+Currently Learning
+
+- Python Programming
+- JavaScript and Frontend Development
+- Artificial Intelligence and Machine Learning
+- Data Structures and Problem Solving
+
+Academic Work
+
+- Practising programming through university coursework.
+- Developing foundational web development skills.
+- Exploring practical applications of programming concepts.
+
+Connect With Me
+
+- GitHub: https://github.com/soroutanirudh7-collab
+- LinkedIn: [Add LinkedIn URL]
+- Email: [Add Email Address]
